@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Blaster Arcade</title>
+    <!-- Font Arcade per l'atmosfera -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        
+        <!-- STELLE DI SFONDO -->
+        <div id="stars"></div>
+
+        <!-- HUD (Punti e Vita) -->
+        <div id="hud">
+            <div class="score">PUNTI: <span id="score-val">0</span></div>
+            <div class="lives">VITA: <span id="lives-val">❤️❤️❤️</span></div>
+        </div>
+
+        <!-- SCHERMATA START/GAMEOVER -->
+        <div id="overlay" class="active">
+            <h1 id="overlay-title">MATH BLASTER</h1>
+            <p id="overlay-subtitle">Distruggi i numeri giusti!</p>
+            <button id="btn-start">INIZIA MISSIONE</button>
+        </div>
+
+        <!-- AREA DI GIOCO (Dove cadono le meteore) -->
+        <div id="space-area"></div>
+
+        <!-- BASE DI COMANDO (In basso) -->
+        <div id="command-center">
+            <!-- Cannone Laser -->
+            <div id="turret">
+                <div class="barrel"></div>
+                <div class="base"></div>
+            </div>
+            
+            <!-- Schermo del Quiz -->
+            <div id="math-screen">
+                <div class="label">OBIETTIVO:</div>
+                <div id="question">PRONTO?</div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
